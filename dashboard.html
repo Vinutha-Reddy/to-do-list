@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+Task Dashboard
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="dashboard-page">
+<div class="container">
+    <h1>My Tasks</h1>
+    <div class="header-row">
+        <div>
+            <div id="userGreeting" class="user-greeting">Hi Guest 👋</div>
+        </div>
+        <div class="top-actions">
+            <div class="search-bar">
+                <span class="search-icon">🔎</span>
+                <input id="search" placeholder="Search">
+            </div>
+            <button class="btn-green" onclick="openAddTaskPage()">Add Task</button>
+            <button id="themeToggle" class="secondary-btn">🌙 Dark Mode</button>
+            <button class="btn-red" onclick="logoutUser()">Log Out</button>
+        </div>
+    </div>
+
+    <div id="taskSummary" class="task-summary">No tasks yet</div>
+
+    <div class="table-wrap">
+        <table class="task-table">
+            <thead>
+                <tr>
+                    <th>Task Name</th>
+                    <th>Priority</th>
+                    <th>Category</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="taskList"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
