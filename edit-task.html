@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="edit-task-page">
+    <div class="container auth-card">
+        <h1>Edit Task</h1>
+        <div class="task-form">
+            <input id="taskInput" placeholder="Task name">
+            <select id="priority">
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <input id="category" placeholder="Category">
+            <input id="dueDate" type="date">
+            <select id="status">
+                <option value="To Do">To Do</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+            <button onclick="saveEditedTask()">Update Task</button>
+            <button class="secondary-btn" onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+        </div>
+    </div>
+
+    <script src="edit-task.js"></script>
+</body>
+</html>
