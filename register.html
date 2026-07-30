@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="register-page">
+    <div class="container auth-card">
+        <h1>Register</h1>
+        <form class="auth-actions" onsubmit="event.preventDefault(); register();">
+            <input id="name" placeholder="Name" required>
+            <input id="email" type="email" placeholder="Email" required>
+            <input id="password" type="password" placeholder="Password" required>
+            <button class="btn-orange" type="submit">Register</button>
+        </form>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
