@@ -2,6 +2,9 @@
 
 A modern and responsive Task Management (To-Do List) web application that helps users organize their daily tasks efficiently. The application provides user authentication, task management, search functionality, dark mode, and Firebase Firestore integration for storing tasks.
 
+🚀 **Live Demo:** https://vinutha-reddy.github.io/to-do-list/
+
+💻 **Source Code:** https://github.com/Vinutha-Reddy/to-do-list
 ---
 
 ## 📖 Overview
