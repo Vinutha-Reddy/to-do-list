@@ -5,6 +5,7 @@ A modern and responsive Task Management (To-Do List) web application that helps 
 🚀 **Live Demo:** https://vinutha-reddy.github.io/to-do-list/
 
 💻 **Source Code:** https://github.com/Vinutha-Reddy/to-do-list
+
 ---
 
 ## 📖 Overview
