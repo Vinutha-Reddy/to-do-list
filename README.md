@@ -297,8 +297,3 @@ using Live Server extension or any local web server.
 
 This project demonstrates the development of a modern web-based To-Do List application using HTML, CSS, JavaScript, and Firebase Firestore. It showcases practical implementation of user authentication, CRUD operations, cloud database integration, responsive user interface design, task organization, search functionality, and client-side application development using contemporary web technologies.
 
----
-
-## Author
-
-Developed as a web-based To-Do List Application project for learning and practical implementation of frontend web development, Firebase cloud services, and modern JavaScript programming concepts.
